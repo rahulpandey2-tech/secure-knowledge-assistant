@@ -1,0 +1,20 @@
+services:
+  app:
+    build: .
+    ports:
+      - "3000:3000"
+    # Optional settings (LLM provider and key, chunking mode, ...). Copy .env.example to .env.
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      PORT: "3000"
+    volumes:
+      # API key digests: edit this file to add or revoke keys (restart to apply).
+      - ./config:/app/config:ro
+      # JSON-lines audit log: docker compose exec app tail -f logs/audit.jsonl
+      - audit-logs:/app/logs
+    restart: unless-stopped
+
+volumes:
+  audit-logs:

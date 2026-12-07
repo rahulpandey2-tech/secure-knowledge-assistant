@@ -1,0 +1,13 @@
+.git
+.env
+node_modules
+dist
+data
+logs
+eval
+tests
+docs/assessment_docs
+docs/evaluation-report.md
+*.log
+probe.txt
+eval-run.txt

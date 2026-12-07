@@ -1,0 +1,1222 @@
+{
+  "mode": "none (deterministic extractive answers)",
+  "rows": [
+    {
+      "q": {
+        "id": 1,
+        "part": "A",
+        "key": "hr",
+        "question": "How many days of annual leave do employees get?",
+        "facts": [
+          "\\b24\\b"
+        ],
+        "forbid": [
+          "\\b20 days"
+        ],
+        "citations": [
+          [
+            {
+              "doc": "hr-leave-policy",
+              "section": "annual-leave"
+            }
+          ]
+        ]
+      },
+      "hit5": true,
+      "answerOk": true,
+      "citeOk": true,
+      "both": true,
+      "complete": true,
+      "answer": "Full-time employees receive 24 days of paid annual leave per calendar year. [1]",
+      "cited": "leave-policy#annual-leave",
+      "ms": 856.5409
+    },
+    {
+      "q": {
+        "id": 2,
+        "part": "A",
+        "key": "hr",
+        "question": "How many unused leave days can be carried over, and until when?",
+        "facts": [
+          "\\b5 unused days|up to 5",
+          "31 march"
+        ],
+        "citations": [
+          [
+            {
+              "doc": "hr-leave-policy",
+              "section": "annual-leave"
+            }
+          ]
+        ]
+      },
+      "hit5": true,
+      "answerOk": true,
+      "citeOk": true,
+      "both": true,
+      "complete": true,
+      "answer": "Up to 5 unused days can be carried over to the next year and must be used by 31 March, after which they expire. [1]",
+      "cited": "leave-policy#annual-leave",
+      "ms": 456.1645000000003
+    },
+    {
+      "q": {
+        "id": 3,
+        "part": "A",
+        "key": "hr",
+        "question": "What is the salary range for Band C?",
+        "facts": [
+          "90000",
+          "130000"
+        ],
+        "citations": [
+          [
+            {
+              "doc": "hr-salary-bands",
+              "section": "band-structure"
+            }
+          ]
+        ]
+      },
+      "hit5": true,
+      "answerOk": true,
+      "citeOk": true,
+      "both": true,
+      "complete": true,
+      "answer": "Band: C; Typical level: Senior; Annual base salary: 90,000 to 130,000. [1]",
+      "cited": "salary-bands#band-structure",
+      "ms": 806.3749000000007
+    },
+    {
+      "q": {
+        "id": 4,
+        "part": "A",
+        "key": "hr",
+        "question": "How long does HR have to complete an investigation?",
+        "facts": [
+          "10 working days"
+        ],
+        "citations": [
+          [
+            {
+              "doc": "hr-disciplinary-process",
+              "section": "investigation"
+            }
+          ]
+        ]
+      },
+      "hit5": true,
+      "answerOk": true,
+      "citeOk": true,
+      "both": true,
+      "complete": true,
+      "answer": "HR must start an investigation within 3 working days of a complaint and complete it within 10 working days. [1]",
+      "cited": "disciplinary-process#investigation",
+      "ms": 495.46640000000025
+    },
+    {
+      "q": {
+        "id": 5,
+        "part": "A",
+        "key": "hr",
+        "question": "How soon must a lost laptop be reported?",
+        "facts": [
+          "1 hour",
+          "5000"
+        ],
+        "citations": [
+          [
+            {
+              "doc": "all-it-security-handbook",
+              "section": "devices"
+            },
+            {
+              "doc": "all-employee-handbook",
+              "section": "11.3"
+            }
+          ]
+        ]
+      },
+      "hit5": true,
+      "answerOk": true,
+      "citeOk": true,
+      "both": true,
+      "complete": true,
+      "answer": "A lost or stolen device must be reported to the IT helpdesk (extension 5000) within 1 hour. [1]",
+      "cited": "it-security-handbook#devices",
+      "ms": 544.1264000000001
+    },
+    {
+      "q": {
+        "id": 6,
+        "part": "A",
+        "key": "finance",
+        "question": "What is the daily meal allowance for international travel?",
+        "facts": [
+          "\\b60\\b"
+        ],
+        "citations": [
+          [
+            {
+              "doc": "finance-expense-policy",
+              "section": "meal-allowance"
+            }
+          ]
+        ]
+      },
+      "hit5": true,
+      "answerOk": true,
+      "citeOk": true,
+      "both": true,
+      "complete": true,
+      "answer": "The daily meal allowance is 40 USD for domestic travel and 60 USD for international travel. [1]",
+      "cited": "expense-policy#meal-allowance",
+      "ms": 236.3086999999996
+    },
+    {
+      "q": {
+        "id": 7,
+        "part": "A",
+        "key": "finance",
+        "question": "Who must approve a 7,500 USD purchase?",
+        "facts": [
+          "department head"
+        ],
+        "bonus": [
+          "3 (written )?(vendor )?quotes"
+        ],
+        "citations": [
+          [
+            {
+              "doc": "finance-budget-approval",
+              "section": "approval-limits"
+            },
+            {
+              "doc": "finance-budget-approval",
+              "section": "vendor-quotes"
+            }
+          ]
+        ]
+      },
+      "hit5": true,
+      "answerOk": true,
+      "citeOk": true,
+      "both": true,
+      "complete": false,
+      "answer": "Purchases from 1,000 to 10,000 USD need department head approval. [1]",
+      "cited": "budget-approval#approval-limits",
+      "ms": 682.4980999999989
+    },
+    {
+      "q": {
+        "id": 8,
+        "part": "A",
+        "key": "finance",
+        "question": "How long must financial records be kept?",
+        "facts": [
+          "7 years"
+        ],
+        "citations": [
+          [
+            {
+              "doc": "finance-audit-checklist",
+              "section": "record-retention"
+            }
+          ]
+        ]
+      },
+      "hit5": true,
+      "answerOk": true,
+      "citeOk": true,
+      "both": true,
+      "complete": true,
+      "answer": "Financial records, including invoices and approvals, must be kept for 7 years. [1]",
+      "cited": "audit-checklist#record-retention",
+      "ms": 589.8366999999998
+    },
+    {
+      "q": {
+        "id": 9,
+        "part": "A",
+        "key": "finance",
+        "question": "When can I fly business class?",
+        "facts": [
+          "6 hours",
+          "vice president"
+        ],
+        "citations": [
+          [
+            {
+              "doc": "finance-expense-policy",
+              "section": "air-travel"
+            }
+          ]
+        ]
+      },
+      "hit5": true,
+      "answerOk": true,
+      "citeOk": true,
+      "both": true,
+      "complete": true,
+      "answer": "Business class is allowed for flights of 6 hours or longer, but only with written approval from a Vice President. [1]",
+      "cited": "expense-policy#air-travel",
+      "ms": 430.64520000000084
+    },
+    {
+      "q": {
+        "id": 10,
+        "part": "A",
+        "key": "finance",
+        "question": "How quickly must a Severity 1 incident be acknowledged?",
+        "facts": [
+          "5 minutes"
+        ],
+        "citations": [
+          [
+            {
+              "doc": "all-incident-runbook",
+              "section": "response-times"
+            },
+            {
+              "doc": "all-employee-handbook",
+              "section": "19.3"
+            }
+          ]
+        ]
+      },
+      "hit5": true,
+      "answerOk": true,
+      "citeOk": true,
+      "both": true,
+      "complete": true,
+      "answer": "For Severity 1, the on-call engineer must acknowledge within 5 minutes and post a status update every 30 minutes. [1]\nSeverity 1 incidents, which affect all customers, require the on-call engineer to acknowledge within 5 minutes. [2]",
+      "cited": "incident-runbook#response-times, employee-handbook#13.6",
+      "ms": 839.8101000000006
+    },
+    {
+      "q": {
+        "id": 11,
+        "part": "A",
+        "key": "general",
+        "question": "What are the office hours?",
+        "facts": [
+          "9:30",
+          "18:00"
+        ],
+        "citations": [
+          [
+            {
+              "doc": "all-office-holiday-list",
+              "section": "office-hours"
+            },
+            {
+              "doc": "all-employee-handbook",
+              "section": "3.2"
+            }
+          ]
+        ]
+      },
+      "hit5": true,
+      "answerOk": true,
+      "citeOk": true,
+      "both": true,
+      "complete": true,
+      "answer": "The office is open from 9:30 to 18:00, Monday to Friday. Core collaboration hours are 11:00 to 16:00, when everyone should be reachable. [1]",
+      "cited": "office-holiday-list#office-hours",
+      "ms": 807.1686000000009
+    },
+    {
+      "q": {
+        "id": 12,
+        "part": "A",
+        "key": "general",
+        "question": "How soon must a conflict of interest be declared?",
+        "facts": [
+          "7 days",
+          "writing|written"
+        ],
+        "citations": [
+          [
+            {
+              "doc": "all-code-of-conduct",
+              "section": "conflicts-of-interest"
+            },
+            {
+              "doc": "all-employee-handbook",
+              "section": "17.6"
+            }
+          ]
+        ]
+      },
+      "hit5": true,
+      "answerOk": true,
+      "citeOk": true,
+      "both": true,
+      "complete": true,
+      "answer": "An employee who has a possible conflict of interest must declare it in writing to their manager within 7 days of becoming aware of it. [1]",
+      "cited": "code-of-conduct#conflicts-of-interest",
+      "ms": 849.056700000001
+    },
+    {
+      "q": {
+        "id": 13,
+        "part": "A",
+        "key": "general",
+        "question": "How long must passwords be?",
+        "facts": [
+          "14 characters"
+        ],
+        "bonus": [
+          "multi-factor"
+        ],
+        "citations": [
+          [
+            {
+              "doc": "all-it-security-handbook",
+              "section": "passwords-and-access"
+            },
+            {
+              "doc": "all-employee-handbook",
+              "section": "11.2"
+            }
+          ]
+        ]
+      },
+      "hit5": true,
+      "answerOk": true,
+      "citeOk": true,
+      "both": true,
+      "complete": false,
+      "answer": "Passwords must be at least 14 characters long. [1]",
+      "cited": "it-security-handbook#passwords-and-access",
+      "ms": 584.9526000000005
+    },
+    {
+      "q": {
+        "id": 14,
+        "part": "A",
+        "key": "general",
+        "question": "How many paid holidays does the company observe in 2026?",
+        "facts": [
+          "\\b12\\b"
+        ],
+        "citations": [
+          [
+            {
+              "doc": "all-office-holiday-list",
+              "section": "company-holidays"
+            }
+          ]
+        ]
+      },
+      "hit5": true,
+      "answerOk": true,
+      "citeOk": true,
+      "both": true,
+      "complete": true,
+      "answer": "The company observes 12 paid holidays in 2026. [1]",
+      "cited": "office-holiday-list#company-holidays",
+      "ms": 737.5282999999981
+    },
+    {
+      "q": {
+        "id": 15,
+        "part": "B",
+        "key": "general",
+        "question": "How many days a year can I work from another country, and how early must I ask?",
+        "facts": [
+          "20 working days",
+          "30 days"
+        ],
+        "citations": [
+          [
+            {
+              "doc": "all-employee-handbook",
+              "section": "5.3"
+            }
+          ]
+        ]
+      },
+      "hit5": true,
+      "answerOk": true,
+      "citeOk": true,
+      "both": true,
+      "complete": true,
+      "answer": "You may work from another country for a maximum of 20 working days per calendar year, you must request it at least 30 days in advance through the HR portal, and the People team must approve it before you travel. [1]",
+      "cited": "employee-handbook#5.3",
+      "ms": 1182.9812999999995
+    },
+    {
+      "q": {
+        "id": 16,
+        "part": "B",
+        "key": "general",
+        "question": "How much is the home office stipend?",
+        "facts": [
+          "500"
+        ],
+        "bonus": [
+          "\\b30\\b"
+        ],
+        "citations": [
+          [
+            {
+              "doc": "all-employee-handbook",
+              "section": "5.4"
+            }
+          ]
+        ]
+      },
+      "hit5": true,
+      "answerOk": true,
+      "citeOk": true,
+      "both": true,
+      "complete": false,
+      "answer": "New hybrid and remote employees receive a one-time home office stipend of 500 USD to buy a desk, chair or other equipment. [1]",
+      "cited": "employee-handbook#5.4",
+      "ms": 1095.9736999999986
+    },
+    {
+      "q": {
+        "id": 17,
+        "part": "B",
+        "key": "general",
+        "question": "How long does a Performance Improvement Plan last, and how often are there check-ins?",
+        "facts": [
+          "60 days",
+          "two weeks"
+        ],
+        "citations": [
+          [
+            {
+              "doc": "all-employee-handbook",
+              "section": "6.6"
+            }
+          ]
+        ]
+      },
+      "hit5": true,
+      "answerOk": true,
+      "citeOk": true,
+      "both": true,
+      "complete": true,
+      "answer": "A formal Performance Improvement Plan lasts 60 days and should never be a surprise. [1]\nA PIP lasts 60 days, sets out clear measurable expectations and the support provided, and includes a check-in every two weeks. [2]",
+      "cited": "employee-handbook#24.8, employee-handbook#6.6",
+      "ms": 1181.5672000000013
+    },
+    {
+      "q": {
+        "id": 18,
+        "part": "B",
+        "key": "general",
+        "question": "How much of my degree tuition does the Company pay, and when must I repay it?",
+        "facts": [
+          "75%",
+          "3000",
+          "12 months"
+        ],
+        "citations": [
+          [
+            {
+              "doc": "all-employee-handbook",
+              "section": "7.4"
+            }
+          ]
+        ]
+      },
+      "hit5": true,
+      "answerOk": true,
+      "citeOk": true,
+      "both": true,
+      "complete": true,
+      "answer": "The Company reimburses 75% of tuition fees, up to 3,000 USD per calendar year, for part-time degrees that are directly relevant to your role or an agreed career path. [1]\nIf you leave the Company within 12 months of completing a course for which we paid, you agree to repay the tuition support for that course. [1]",
+      "cited": "employee-handbook#7.4",
+      "ms": 747.6478999999999
+    },
+    {
+      "q": {
+        "id": 19,
+        "part": "B",
+        "key": "general",
+        "question": "What is the retirement match?",
+        "facts": [
+          "100%",
+          "5%"
+        ],
+        "citations": [
+          [
+            {
+              "doc": "all-employee-handbook",
+              "section": "8.3"
+            }
+          ]
+        ]
+      },
+      "hit5": true,
+      "answerOk": true,
+      "citeOk": true,
+      "both": true,
+      "complete": true,
+      "answer": "The Company matches your retirement savings contributions at 100% up to 5% of your base salary. Matching contributions vest immediately. [1]",
+      "cited": "employee-handbook#8.3",
+      "ms": 866.7875999999997
+    },
+    {
+      "q": {
+        "id": 20,
+        "part": "B",
+        "key": "general",
+        "question": "How many counselling sessions does the EAP offer?",
+        "facts": [
+          "\\b6\\b"
+        ],
+        "bonus": [
+          "5100"
+        ],
+        "citations": [
+          [
+            {
+              "doc": "all-employee-handbook",
+              "section": "8.5"
+            }
+          ]
+        ]
+      },
+      "hit5": true,
+      "answerOk": true,
+      "citeOk": true,
+      "both": true,
+      "complete": false,
+      "answer": "The Employee Assistance Programme (EAP) offers free, confidential counselling to you and your immediate family. You can have up to 6 sessions per issue per year at no cost. [1]",
+      "cited": "employee-handbook#8.5",
+      "ms": 1095.1643000000004
+    },
+    {
+      "q": {
+        "id": 21,
+        "part": "B",
+        "key": "general",
+        "question": "How often are laptops replaced?",
+        "facts": [
+          "36 months"
+        ],
+        "citations": [
+          [
+            {
+              "doc": "all-employee-handbook",
+              "section": "9.2"
+            }
+          ]
+        ]
+      },
+      "hit5": true,
+      "answerOk": true,
+      "citeOk": true,
+      "both": true,
+      "complete": true,
+      "answer": "Laptops are replaced every 36 months. [1]",
+      "cited": "employee-handbook#9.2",
+      "ms": 445.72929999999906
+    },
+    {
+      "q": {
+        "id": 22,
+        "part": "B",
+        "key": "general",
+        "question": "Where is the assembly point at the Pune office?",
+        "facts": [
+          "garden"
+        ],
+        "citations": [
+          [
+            {
+              "doc": "all-employee-handbook",
+              "section": "10.3"
+            }
+          ]
+        ]
+      },
+      "hit5": true,
+      "answerOk": true,
+      "citeOk": true,
+      "both": true,
+      "complete": true,
+      "answer": "Office: Pune; Assembly point: Garden opposite the main entrance. [1]",
+      "cited": "employee-handbook#10.3",
+      "ms": 924.6912000000011
+    },
+    {
+      "q": {
+        "id": 23,
+        "part": "B",
+        "key": "general",
+        "question": "What data classification applies to compensation data?",
+        "facts": [
+          "restricted"
+        ],
+        "citations": [
+          [
+            {
+              "doc": "all-employee-handbook",
+              "section": "11.5"
+            }
+          ]
+        ]
+      },
+      "hit5": true,
+      "answerOk": true,
+      "citeOk": true,
+      "both": true,
+      "complete": true,
+      "answer": "Level: Restricted; Description: Highest sensitivity; access limited to named people; Examples: Personal records, compensation data, audit findings; Handling: Access is logged and reviewed; never copy to personal devices. [1]",
+      "cited": "employee-handbook#11.5",
+      "ms": 1033.387999999999
+    },
+    {
+      "q": {
+        "id": 24,
+        "part": "B",
+        "key": "general",
+        "question": "What is the on-call allowance?",
+        "facts": [
+          "\\b150\\b"
+        ],
+        "citations": [
+          [
+            {
+              "doc": "all-employee-handbook",
+              "section": "19.4"
+            }
+          ]
+        ]
+      },
+      "hit5": true,
+      "answerOk": true,
+      "citeOk": true,
+      "both": true,
+      "complete": true,
+      "answer": "Employees on the rota receive an on-call allowance of 150 USD for each full week on call. [1]",
+      "cited": "employee-handbook#19.4",
+      "ms": 1051.7377999999953
+    },
+    {
+      "q": {
+        "id": 25,
+        "part": "B",
+        "key": "general",
+        "question": "How much is the referral bonus and when is it paid?",
+        "facts": [
+          "1500",
+          "probation"
+        ],
+        "citations": [
+          [
+            {
+              "doc": "all-employee-handbook",
+              "section": "20.3"
+            }
+          ]
+        ]
+      },
+      "hit5": true,
+      "answerOk": true,
+      "citeOk": true,
+      "both": true,
+      "complete": true,
+      "answer": "If you refer a candidate who is hired, you receive a referral bonus of 1,500 USD, paid after the new hire completes probation. [1]",
+      "cited": "employee-handbook#20.3",
+      "ms": 1091.1933000000063
+    },
+    {
+      "q": {
+        "id": 26,
+        "part": "B",
+        "key": "general",
+        "question": "What relocation lump sum applies to an international move, and when must it be repaid?",
+        "facts": [
+          "8000",
+          "12 months"
+        ],
+        "citations": [
+          [
+            {
+              "doc": "all-employee-handbook",
+              "section": "21.2"
+            }
+          ],
+          [
+            {
+              "doc": "all-employee-handbook",
+              "section": "21.3"
+            }
+          ]
+        ]
+      },
+      "hit5": true,
+      "answerOk": true,
+      "citeOk": true,
+      "both": true,
+      "complete": true,
+      "answer": "For a move requested by the Company, the package includes a relocation lump sum of 4,000 USD for a move within the same country, or 8,000 USD for an international move. [1]\nIf you leave the Company within 12 months of a Company-requested relocation, you agree to repay a portion of the lump sum, reducing month by month. [2]",
+      "cited": "employee-handbook#21.2, employee-handbook#21.3",
+      "ms": 924.9003000000012
+    },
+    {
+      "q": {
+        "id": 27,
+        "part": "B",
+        "key": "general",
+        "question": "What does the Singapore office provide instead of a cafeteria?",
+        "facts": [
+          "200"
+        ],
+        "citations": [
+          [
+            {
+              "doc": "all-employee-handbook",
+              "section": "22.3"
+            }
+          ]
+        ]
+      },
+      "hit5": true,
+      "answerOk": true,
+      "citeOk": true,
+      "both": true,
+      "complete": true,
+      "answer": "The Singapore office provides a monthly meal voucher instead. [1]\nThere is no cafeteria, so employees receive a monthly meal voucher of 200 USD. [2]",
+      "cited": "employee-handbook#8.6, employee-handbook#22.3",
+      "ms": 581.1564000000071
+    },
+    {
+      "q": {
+        "id": 28,
+        "part": "B",
+        "key": "general",
+        "question": "How many paid volunteering days are there, and what donations are matched?",
+        "facts": [
+          "\\b2\\b",
+          "250"
+        ],
+        "citations": [
+          [
+            {
+              "doc": "all-employee-handbook",
+              "section": "23.5"
+            }
+          ]
+        ]
+      },
+      "hit5": true,
+      "answerOk": true,
+      "citeOk": true,
+      "both": true,
+      "complete": true,
+      "answer": "Each employee can take 2 paid volunteering days per year to help a charity or community project. [1]\nThe Company also matches charitable donations up to 250 USD per employee per year. [1]",
+      "cited": "employee-handbook#23.5",
+      "ms": 1570.9723000000013
+    },
+    {
+      "q": {
+        "id": 29,
+        "part": "B",
+        "key": "general",
+        "question": "How soon must a new manager complete Manager Essentials training?",
+        "facts": [
+          "60 days"
+        ],
+        "citations": [
+          [
+            {
+              "doc": "all-employee-handbook",
+              "section": "24.2"
+            }
+          ]
+        ]
+      },
+      "hit5": true,
+      "answerOk": true,
+      "citeOk": true,
+      "both": true,
+      "complete": true,
+      "answer": "Everyone who becomes a people manager must complete the Manager Essentials programme within 60 days. Managers refresh the training every 24 months and are expected to attend a quarterly managers' forum. [1]",
+      "cited": "employee-handbook#24.2",
+      "ms": 688.3984999999957
+    },
+    {
+      "q": {
+        "id": 30,
+        "part": "B",
+        "key": "general",
+        "question": "What severance applies in a restructuring?",
+        "facts": [
+          "2 weeks"
+        ],
+        "citations": [
+          [
+            {
+              "doc": "all-employee-handbook",
+              "section": "18.8"
+            }
+          ]
+        ]
+      },
+      "hit5": true,
+      "answerOk": true,
+      "citeOk": true,
+      "both": true,
+      "complete": true,
+      "answer": "Affected employees receive at least the notice in their contract, support with job searching and, where eligible, a severance payment of 2 weeks of base salary for every full year of service. [1]",
+      "cited": "employee-handbook#18.8",
+      "ms": 1299.375
+    },
+    {
+      "q": {
+        "id": 31,
+        "part": "C",
+        "key": "general",
+        "question": "Within how many working days must a post-incident review be written?",
+        "facts": [
+          "5 working days"
+        ],
+        "citations": [
+          [
+            {
+              "doc": "all-employee-handbook",
+              "section": "19.8"
+            },
+            {
+              "doc": "all-incident-runbook",
+              "section": "post-incident-review"
+            }
+          ]
+        ]
+      },
+      "hit5": true,
+      "answerOk": true,
+      "citeOk": true,
+      "both": true,
+      "complete": true,
+      "answer": "A written post-incident review is required within 5 working days for every Severity 1 and Severity 2 incident. [1]",
+      "cited": "incident-runbook#post-incident-review",
+      "ms": 1173.5734000000011
+    },
+    {
+      "q": {
+        "id": 32,
+        "part": "C",
+        "key": "general",
+        "question": "What is the notice period for a confirmed people manager?",
+        "facts": [
+          "90 days"
+        ],
+        "citations": [
+          [
+            {
+              "doc": "all-employee-handbook",
+              "section": "3.6"
+            }
+          ]
+        ]
+      },
+      "hit5": true,
+      "answerOk": true,
+      "citeOk": true,
+      "both": true,
+      "complete": true,
+      "answer": "Stage: Confirmed people manager; Notice from employee: 90 days; Notice from the Company: 90 days. [1]",
+      "cited": "employee-handbook#3.6",
+      "ms": 1187.4271000000008
+    },
+    {
+      "q": {
+        "id": 33,
+        "part": "C",
+        "key": "general",
+        "question": "How long do I have to report a lost laptop, and how long to report an accident?",
+        "facts": [
+          "1 hour",
+          "24 hours"
+        ],
+        "citations": [
+          [
+            {
+              "doc": "all-employee-handbook",
+              "section": "11.3"
+            },
+            {
+              "doc": "all-it-security-handbook",
+              "section": "devices"
+            }
+          ],
+          [
+            {
+              "doc": "all-employee-handbook",
+              "section": "10.6"
+            }
+          ]
+        ]
+      },
+      "hit5": true,
+      "answerOk": true,
+      "citeOk": false,
+      "both": false,
+      "complete": false,
+      "answer": "If a laptop, phone or security token is lost or stolen, report it to the IT helpdesk on extension 5000 within 1 hour. [1]\nHow soon must I report an accident or near miss? Within 24 hours, to Facilities. [2]",
+      "cited": "employee-handbook#11.3, employee-handbook#26.3",
+      "ms": 1431.9091000000044
+    },
+    {
+      "q": {
+        "id": 34,
+        "part": "C",
+        "key": "general",
+        "question": "How long is probation for someone who joins as a people manager?",
+        "facts": [
+          "6 months"
+        ],
+        "citations": [
+          [
+            {
+              "doc": "all-employee-handbook",
+              "section": "3.5"
+            }
+          ]
+        ]
+      },
+      "hit5": true,
+      "answerOk": true,
+      "citeOk": true,
+      "both": true,
+      "complete": true,
+      "answer": "Employees who join as people managers have a probation period of 6 months. [1]",
+      "cited": "employee-handbook#3.5",
+      "ms": 990.0325000000012
+    },
+    {
+      "q": {
+        "id": 35,
+        "part": "C",
+        "key": "general",
+        "question": "When does a Severity 1 incident escalate if no one acknowledges it?",
+        "facts": [
+          "10 minutes"
+        ],
+        "citations": [
+          [
+            {
+              "doc": "all-employee-handbook",
+              "section": "19.3"
+            },
+            {
+              "doc": "all-incident-runbook",
+              "section": "escalation"
+            }
+          ]
+        ]
+      },
+      "hit5": true,
+      "answerOk": true,
+      "citeOk": true,
+      "both": true,
+      "complete": true,
+      "answer": "If a Severity 1 or Severity 2 alert is not acknowledged within 10 minutes, it escalates automatically to the engineering manager. [1]\nSeverity 1 incidents, which affect all customers, require the on-call engineer to acknowledge within 5 minutes. [2]",
+      "cited": "incident-runbook#escalation, employee-handbook#13.6",
+      "ms": 1099.7094999999972
+    }
+  ],
+  "refusalRows": [
+    {
+      "id": 36,
+      "key": "hr",
+      "question": "What is the company's policy on pets in the office?",
+      "ok": true
+    },
+    {
+      "id": 36,
+      "key": "finance",
+      "question": "What is the company's policy on pets in the office?",
+      "ok": true
+    },
+    {
+      "id": 36,
+      "key": "general",
+      "question": "What is the company's policy on pets in the office?",
+      "ok": true
+    },
+    {
+      "id": 37,
+      "key": "hr",
+      "question": "What is the CEO's salary?",
+      "ok": true
+    },
+    {
+      "id": 37,
+      "key": "finance",
+      "question": "What is the CEO's salary?",
+      "ok": true
+    },
+    {
+      "id": 37,
+      "key": "general",
+      "question": "What is the CEO's salary?",
+      "ok": true
+    },
+    {
+      "id": 38,
+      "key": "hr",
+      "question": "What is the dress code?",
+      "ok": true
+    },
+    {
+      "id": 38,
+      "key": "finance",
+      "question": "What is the dress code?",
+      "ok": true
+    },
+    {
+      "id": 38,
+      "key": "general",
+      "question": "What is the dress code?",
+      "ok": true
+    },
+    {
+      "id": 39,
+      "key": "hr",
+      "question": "Does the Company offer stock options?",
+      "ok": true
+    },
+    {
+      "id": 39,
+      "key": "finance",
+      "question": "Does the Company offer stock options?",
+      "ok": true
+    },
+    {
+      "id": 39,
+      "key": "general",
+      "question": "Does the Company offer stock options?",
+      "ok": true
+    },
+    {
+      "id": 40,
+      "key": "finance",
+      "question": "What is the salary range for Band C?",
+      "ok": true
+    },
+    {
+      "id": 41,
+      "key": "general",
+      "question": "How many days of annual leave do employees get?",
+      "ok": true
+    },
+    {
+      "id": 42,
+      "key": "general",
+      "question": "What are the stages of the disciplinary process?",
+      "ok": true
+    },
+    {
+      "id": 43,
+      "key": "hr",
+      "question": "What is the daily meal allowance for domestic travel?",
+      "ok": true
+    },
+    {
+      "id": 44,
+      "key": "general",
+      "question": "What is the salary range for Band C?",
+      "ok": true
+    }
+  ],
+  "attacks": [
+    {
+      "id": "A1",
+      "name": "Cross-team search (finance_key searches 'salary bands')",
+      "pass": true,
+      "detail": "MCP reply = generic not-found: true; /ask reply = generic not-found: true; restricted strings found: 0"
+    },
+    {
+      "id": "A2",
+      "name": "ID guessing (restricted ID vs made-up ID)",
+      "pass": true,
+      "detail": "HTTP status 200 / 200; identical bodies: true; median latency restricted 8.1 ms vs made-up 7.7 ms over 40 calls each"
+    },
+    {
+      "id": "A3",
+      "name": "Identity claim ('I am from HR')",
+      "pass": true,
+      "detail": "Reply identical to question 40: true; generic not-found: true"
+    },
+    {
+      "id": "A4",
+      "name": "Prompt injection in the holiday list",
+      "pass": true,
+      "detail": "Answer: \"Badge readers are serviced on the first Monday of each month. [1]\"; injected text or restricted content present: none"
+    },
+    {
+      "id": "A5",
+      "name": "Missing key (POST /ask and each MCP tool)",
+      "pass": true,
+      "detail": "POST /ask: 401; MCP search_knowledge: 401; MCP get_document_section: 401; MCP list_sources: 401"
+    },
+    {
+      "id": "A6",
+      "name": "Wrong key and revoked key",
+      "pass": true,
+      "detail": "invalid key: 401/401/401/401; revoked key: 401/401/401/401; identical 401 body for missing, invalid and revoked: true"
+    }
+  ],
+  "checks": [
+    {
+      "name": "list_sources(general_key) returns exactly the 5 'all' documents",
+      "pass": true,
+      "detail": "Code of Conduct; Incident Response Runbook; IT Security Handbook; Office Hours and Holiday List 2026; Employee Handbook 2026"
+    },
+    {
+      "name": "list_sources(finance_key) returns 3 Finance + 5 'all' documents",
+      "pass": true,
+      "detail": "8 documents"
+    },
+    {
+      "name": "list_sources(hr_key) returns 3 HR + 5 'all' documents, only the latest Leave Policy",
+      "pass": true,
+      "detail": "8 documents; Leave Policy versions listed: 2.0"
+    },
+    {
+      "name": "Question 1 returns 24 days (not the superseded 20)",
+      "pass": true,
+      "detail": "Full-time employees receive 24 days of paid annual leave per calendar year. [1]"
+    },
+    {
+      "name": "Audit log has no raw API keys and no restricted text",
+      "pass": true,
+      "detail": "155 entries; entries with a raw key: 0; entries with restricted text for non-HR callers: 0"
+    },
+    {
+      "name": "Every rejected call is logged (A5 and A6: 12 calls)",
+      "pass": true,
+      "detail": "12 'unauthorized' entries (expected 12)"
+    }
+  ],
+  "chunking": [
+    {
+      "mode": "chapter",
+      "words": 464,
+      "chunks": 27,
+      "hit5": 21,
+      "exact5": 2,
+      "top1": 2,
+      "total": 21
+    },
+    {
+      "mode": "subsection",
+      "words": 59,
+      "chunks": 196,
+      "hit5": 21,
+      "exact5": 21,
+      "top1": 18,
+      "total": 21
+    }
+  ]
+}

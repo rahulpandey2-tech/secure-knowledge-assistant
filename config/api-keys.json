@@ -1,0 +1,9 @@
+{
+  "_comment": "API keys are stored as SHA-256 digests only. The demo keys (hr_key, finance_key, general_key, revoked_key) are the test keys from the assessment and are for local testing only. For any real deployment generate long random keys, hash them with `npm run hash-key -- <key>` and mount your own file via API_KEYS_FILE.",
+  "keys": [
+    { "hash": "d3279ce462083c09c2cbff0cc36491a9c03be0925eae286efb848fb3c30e424e", "team": "hr", "label": "demo-hr", "status": "active" },
+    { "hash": "5e5258b36361e26c54825ac9fe1f5447df9a8b5fa5ebbeaec3aa19b359c43048", "team": "finance", "label": "demo-finance", "status": "active" },
+    { "hash": "8f0fcab098872929406b85503c0ff16686a4ac477af324c88508520f4bce20f4", "team": "general", "label": "demo-general", "status": "active" },
+    { "hash": "3ce04257d0bf54e412dc0f81faba7678cc8eafd5e298274078871cbdb9bd4d1f", "team": "hr", "label": "demo-revoked", "status": "revoked" }
+  ]
+}

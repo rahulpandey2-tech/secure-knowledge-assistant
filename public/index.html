@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Secure Knowledge Assistant</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Secure Knowledge Assistant</h1>
+      <p class="hint">Answers come only from the documents your team is allowed to see.</p>
+
+      <section class="card">
+        <label for="key">API key</label>
+        <input id="key" type="password" autocomplete="off" placeholder="Paste your API key" />
+        <p class="hint">Your team is decided by this key on the server. The key is kept only in this browser tab.</p>
+      </section>
+
+      <form id="form" class="card">
+        <label for="question">Question</label>
+        <textarea id="question" rows="3" maxlength="1000" placeholder="e.g. How many days of annual leave do employees get?"></textarea>
+        <button id="send" type="submit">Ask</button>
+      </form>
+
+      <section id="result" class="card" hidden>
+        <h2 id="status"></h2>
+        <p id="answer"></p>
+        <div id="citations-box" hidden>
+          <h3>Sources</h3>
+          <ol id="citations"></ol>
+        </div>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>
